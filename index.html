@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thrifty Sole — Premium Pre-Loved & Brand New Footwear</title>
+  <meta name="description" content="Discover premium pre-loved and brand new international footwear at unbeatable prices. Shop sneakers, boots, sandals, and more from top global brands.">
+  <meta property="og:title" content="Thrifty Sole — Premium Pre-Loved & Brand New Footwear">
+  <meta property="og:description" content="Your trusted marketplace for quality international footwear. Pre-loved and brand new shoes at incredible value.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Skip to Content -->
+  <a href="#main-content" class="skip-to-content">Skip to content</a>
+
+  <!-- ============================================
+       MARQUEE ANNOUNCEMENT BAR
+       ============================================ -->
+  <div class="marquee-bar" id="marquee-bar" aria-label="Announcements">
+    <div class="marquee-track">
+      <span class="marquee-content">
+        🔥 FLAT 15% OFF ON ALL ORDERS ABOVE RS. 8,000 — USE CODE: THRIFTY15 &nbsp;&nbsp;|&nbsp;&nbsp;
+        ✈️ FREE SHIPPING ACROSS PAKISTAN ON ORDERS ABOVE RS. 5,000 &nbsp;&nbsp;|&nbsp;&nbsp;
+        🏷️ AUTHENTICITY GUARANTEED ON EVERY PAIR &nbsp;&nbsp;|&nbsp;&nbsp;
+        ⏰ FLASH SALE — ENDS IN 48 HOURS &nbsp;&nbsp;|&nbsp;&nbsp;
+        🔥 FLAT 15% OFF ON ALL ORDERS ABOVE RS. 8,000 — USE CODE: THRIFTY15 &nbsp;&nbsp;|&nbsp;&nbsp;
+        ✈️ FREE SHIPPING ACROSS PAKISTAN ON ORDERS ABOVE RS. 5,000 &nbsp;&nbsp;|&nbsp;&nbsp;
+        🏷️ AUTHENTICITY GUARANTEED ON EVERY PAIR &nbsp;&nbsp;|&nbsp;&nbsp;
+        ⏰ FLASH SALE — ENDS IN 48 HOURS &nbsp;&nbsp;|&nbsp;&nbsp;
+      </span>
+    </div>
+  </div>
+
+  <!-- ============================================
+       HEADER
+       ============================================ -->
+  <header class="site-header" id="site-header">
+    <!-- Top Utility Bar -->
+    <div class="utility-bar">
+      <div class="container">
+        <div class="utility-bar__inner">
+          <div class="utility-bar__links">
+            <a href="#" id="link-track-order">Track Order</a>
+            <a href="#" id="link-help">Help & FAQ</a>
+            <a href="#" id="link-store">Store Locator</a>
+          </div>
+          <div class="utility-bar__right">
+            <span>📞 0300-1234567</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Header -->
+    <div class="header-main">
+      <div class="container">
+        <div class="header-main__inner">
+          <!-- Mobile Menu Toggle -->
+          <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
+            <span class="menu-toggle__bar"></span>
+            <span class="menu-toggle__bar"></span>
+            <span class="menu-toggle__bar"></span>
+          </button>
+
+          <!-- Logo -->
+          <a href="#" class="site-logo" id="site-logo">
+            <span class="logo-icon">👟</span>
+            <span class="logo-text">THRIFTY<span class="logo-accent">SOLE</span></span>
+          </a>
+
+          <!-- Search Bar -->
+          <div class="header-search" id="header-search">
+            <form class="search-form" role="search" action="#">
+              <label for="search-input" class="visually-hidden">Search for shoes</label>
+              <input type="search" id="search-input" class="search-form__input" placeholder="Search for brands, styles, sizes...">
+              <button type="submit" class="search-form__btn" aria-label="Search">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              </button>
+            </form>
+          </div>
+
+          <!-- Header Icons -->
+          <div class="header-icons">
+            <a href="#" class="header-icon" id="icon-user" aria-label="Account">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </a>
+            <a href="#" class="header-icon" id="icon-wishlist" aria-label="Wishlist">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </a>
+            <a href="#" class="header-icon header-icon--cart" id="icon-cart" aria-label="Cart">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+              <span class="cart-badge" id="cart-badge">0</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="nav-bar" id="nav-bar" aria-label="Main navigation">
+      <div class="container">
+        <ul class="nav-list" id="nav-list">
+          <li class="nav-item"><a href="#" class="nav-link nav-link--sale">SALE</a></li>
+          <li class="nav-item">
+            <a href="#" class="nav-link">NEW ARRIVALS</a>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link">MEN</a>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link">SNEAKERS</a>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link">BOOTS</a>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link">SANDALS</a>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link">ACCESSORIES</a>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link">BRANDS</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ============================================
+       MOBILE DRAWER MENU
+       ============================================ -->
+  <div class="drawer-overlay" id="drawer-overlay"></div>
+  <aside class="drawer-menu" id="drawer-menu" aria-label="Mobile navigation" role="navigation">
+    <div class="drawer-menu__header">
+      <span class="drawer-menu__title">Menu</span>
+      <button class="drawer-menu__close" id="drawer-close" aria-label="Close menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <ul class="drawer-menu__list">
+      <li><a href="#">SALE</a></li>
+      <li><a href="#">NEW ARRIVALS</a></li>
+      <li><a href="#">MEN</a></li>
+      <li><a href="#">SNEAKERS</a></li>
+      <li><a href="#">BOOTS</a></li>
+      <li><a href="#">SANDALS</a></li>
+      <li><a href="#">ACCESSORIES</a></li>
+      <li><a href="#">BRANDS</a></li>
+    </ul>
+    <div class="drawer-menu__footer">
+      <a href="#">Track Order</a>
+      <a href="#">Help & FAQ</a>
+      <a href="#">📞 0300-1234567</a>
+    </div>
+  </aside>
+
+  <!-- ============================================
+       CART DRAWER
+       ============================================ -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping Cart">
+    <div class="cart-drawer__header">
+      <h2 class="cart-drawer__title">Your Cart</h2>
+      <button class="cart-drawer__close" id="cart-close" aria-label="Close cart">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="cart-drawer__body" id="cart-items-container">
+      <div class="cart-empty-msg" id="cart-empty-msg">Your cart is currently empty.</div>
+    </div>
+    <div class="cart-drawer__footer">
+      <div class="cart-summary">
+        <span>Subtotal</span>
+        <span id="cart-subtotal">Rs. 0</span>
+      </div>
+      <button class="btn btn--primary btn--full" id="checkout-btn">PROCEED TO CHECKOUT</button>
+    </div>
+  </aside>
+
+  <!-- ============================================
+       MAIN CONTENT
+       ============================================ -->
+  <main id="main-content">
+
+    <!-- ========== HERO SLIDER ========== -->
+    <section class="hero-slider" id="hero-slider" aria-label="Featured promotions">
+      <div class="hero-slider__track">
+        <!-- Slide 1 -->
+        <div class="hero-slide hero-slide--active" data-slide="0">
+          <img src="images/3.jpeg" alt="Vibrant running shoes collection" class="hero-slide__img" loading="eager">
+          <div class="hero-slide__overlay">
+            <div class="hero-slide__content">
+              <p class="hero-slide__tag">WANT 15% OFF?</p>
+              <h1 class="hero-slide__heading">ICONIC<br><span class="hero-slide__heading--accent">RUNNERS</span></h1>
+              <a href="#" class="btn btn--primary hero-slide__cta" id="hero-cta-1">Explore Now →</a>
+            </div>
+          </div>
+        </div>
+        <!-- Slide 2 -->
+        <div class="hero-slide" data-slide="1">
+          <img src="images/4.jpeg" alt="Classic sneakers for every occasion" class="hero-slide__img" loading="lazy">
+          <div class="hero-slide__overlay">
+            <div class="hero-slide__content">
+              <p class="hero-slide__tag">FRESH DROPS</p>
+              <h2 class="hero-slide__heading">STREET<br><span class="hero-slide__heading--accent">CLASSICS</span></h2>
+              <a href="#" class="btn btn--primary hero-slide__cta" id="hero-cta-2">Shop Now →</a>
+            </div>
+          </div>
+        </div>
+        <!-- Slide 3 -->
+        <div class="hero-slide" data-slide="2">
+          <img src="images/2.jpeg" alt="Premium performance footwear" class="hero-slide__img" loading="lazy">
+          <div class="hero-slide__overlay">
+            <div class="hero-slide__content">
+              <p class="hero-slide__tag">PERFORMANCE</p>
+              <h2 class="hero-slide__heading">TRAIL<br><span class="hero-slide__heading--accent">BLAZERS</span></h2>
+              <a href="#" class="btn btn--primary hero-slide__cta" id="hero-cta-3">Discover →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Slider Dots -->
+      <div class="hero-slider__dots" role="tablist" aria-label="Slide controls">
+        <button class="hero-dot hero-dot--active" data-dot="0" role="tab" aria-label="Slide 1" aria-selected="true"></button>
+        <button class="hero-dot" data-dot="1" role="tab" aria-label="Slide 2" aria-selected="false"></button>
+        <button class="hero-dot" data-dot="2" role="tab" aria-label="Slide 3" aria-selected="false"></button>
+      </div>
+      <!-- Slider Arrows -->
+      <button class="hero-arrow hero-arrow--prev" id="hero-prev" aria-label="Previous slide">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <button class="hero-arrow hero-arrow--next" id="hero-next" aria-label="Next slide">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </section>
+
+    <!-- ========== CATEGORY CIRCLES ========== -->
+    <section class="category-circles" id="category-circles" aria-label="Shop by category">
+      <div class="container">
+        <div class="category-circles__row">
+          <a href="#" class="category-circle" id="cat-men">
+            <div class="category-circle__img-wrap">
+              <img src="images/7.jpeg" alt="Men's footwear" class="category-circle__img" loading="lazy">
+            </div>
+            <span class="category-circle__label">MEN</span>
+          </a>
+          <a href="#" class="category-circle" id="cat-sneakers">
+            <div class="category-circle__img-wrap">
+              <img src="images/5.jpeg" alt="Sneakers" class="category-circle__img" loading="lazy">
+            </div>
+            <span class="category-circle__label">SNEAKERS</span>
+          </a>
+          <a href="#" class="category-circle" id="cat-accessories">
+            <div class="category-circle__img-wrap">
+              <img src="images/6.jpeg" alt="Accessories" class="category-circle__img" loading="lazy">
+            </div>
+            <span class="category-circle__label">ACCESSORIES</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== NEW ARRIVALS ========== -->
+    <section class="product-section" id="new-arrivals" aria-label="New Arrivals">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">New Arrivals</h2>
+          <a href="#" class="section-link" id="link-new-arrivals">View All →</a>
+        </div>
+        <div class="product-grid product-grid--4">
+          <!-- Product Card 1 -->
+          <article class="product-card" id="product-1">
+            <a href="#" class="product-card__link">
+              <div class="product-card__image-wrap">
+                <img src="images/1.jpeg" alt="Retro Runner Crimson" class="product-card__img" loading="lazy">
+                <span class="product-card__badge product-card__badge--sale">SALE</span>
+                <button class="product-card__wishlist" aria-label="Add to wishlist">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+              </div>
+              <div class="product-card__info">
+                <span class="product-card__condition product-card__condition--very-good">Very Good</span>
+                <h3 class="product-card__title">Retro Runner Crimson — Men's Size 42</h3>
+                <div class="product-card__price">
+                  <span class="product-card__price--current">Rs. 6,490</span>
+                  <span class="product-card__price--original">Rs. 12,500</span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <!-- Product Card 2 -->
+          <article class="product-card" id="product-2">
+            <a href="#" class="product-card__link">
+              <div class="product-card__image-wrap">
+                <img src="images/2.jpeg" alt="Gel Quantum Black" class="product-card__img" loading="lazy">
+                <span class="product-card__badge product-card__badge--new">NEW</span>
+                <button class="product-card__wishlist" aria-label="Add to wishlist">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+              </div>
+              <div class="product-card__info">
+                <span class="product-card__condition product-card__condition--like-new">Like New</span>
+                <h3 class="product-card__title">Gel Quantum Performance — Men's Size 44</h3>
+                <div class="product-card__price">
+                  <span class="product-card__price--current">Rs. 9,750</span>
+                  <span class="product-card__price--original">Rs. 18,000</span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <!-- Product Card 3 -->
+          <article class="product-card" id="product-3">
+            <a href="#" class="product-card__link">
+              <div class="product-card__image-wrap">
+                <img src="images/3.jpeg" alt="Clifton Rush Orange" class="product-card__img" loading="lazy">
+                <button class="product-card__wishlist" aria-label="Add to wishlist">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+              </div>
+              <div class="product-card__info">
+                <span class="product-card__condition product-card__condition--brand-new">Brand New</span>
+                <h3 class="product-card__title">Clifton Rush — Unisex Size 43</h3>
+                <div class="product-card__price">
+                  <span class="product-card__price--current">Rs. 14,200</span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <!-- Product Card 4 -->
+          <article class="product-card" id="product-4">
+            <a href="#" class="product-card__link">
+              <div class="product-card__image-wrap">
+                <img src="images/4.jpeg" alt="Dunk Low Platinum" class="product-card__img" loading="lazy">
+                <span class="product-card__badge product-card__badge--sale">SALE</span>
+                <button class="product-card__wishlist" aria-label="Add to wishlist">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+              </div>
+              <div class="product-card__info">
+                <span class="product-card__condition product-card__condition--very-good">Very Good</span>
+                <h3 class="product-card__title">Dunk Low Platinum — Men's Size 41</h3>
+                <div class="product-card__price">
+                  <span class="product-card__price--current">Rs. 8,990</span>
+                  <span class="product-card__price--original">Rs. 15,500</span>
+                </div>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== COUNTDOWN / PROMO BANNER ========== -->
+    <section class="countdown-banner" id="countdown-banner" aria-label="Limited time offer">
+      <div class="container">
+        <div class="countdown-banner__inner">
+          <div class="countdown-banner__text">
+            <span class="countdown-banner__label">⚡ MEGA CLEARANCE</span>
+            <span class="countdown-banner__sub">Up to 60% Off — Ends In:</span>
+          </div>
+          <div class="countdown-timer" id="countdown-timer" aria-live="polite">
+            <div class="countdown-timer__unit">
+              <span class="countdown-timer__digit" id="countdown-days">02</span>
+              <span class="countdown-timer__label">Days</span>
+            </div>
+            <span class="countdown-timer__sep">:</span>
+            <div class="countdown-timer__unit">
+              <span class="countdown-timer__digit" id="countdown-hours">14</span>
+              <span class="countdown-timer__label">Hrs</span>
+            </div>
+            <span class="countdown-timer__sep">:</span>
+            <div class="countdown-timer__unit">
+              <span class="countdown-timer__digit" id="countdown-minutes">37</span>
+              <span class="countdown-timer__label">Min</span>
+            </div>
+            <span class="countdown-timer__sep">:</span>
+            <div class="countdown-timer__unit">
+              <span class="countdown-timer__digit" id="countdown-seconds">52</span>
+              <span class="countdown-timer__label">Sec</span>
+            </div>
+          </div>
+          <a href="#" class="btn btn--dark countdown-banner__cta" id="countdown-cta">SHOP THE SALE</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== BRAND FEATURE BANNER (Store Returns style) ========== -->
+    <section class="brand-feature" id="brand-feature" aria-label="Store returns">
+      <div class="container">
+        <div class="brand-feature__inner">
+          <div class="brand-feature__image">
+            <img src="images/5.jpeg" alt="Premium footwear showcase" class="brand-feature__img" loading="lazy">
+          </div>
+          <div class="brand-feature__content">
+            <div class="brand-feature__badge">
+              <span class="brand-feature__icon">👟</span>
+              <span class="brand-feature__brand-name">THRIFTY SOLE</span>
+            </div>
+            <h2 class="brand-feature__heading">TIMELESS IN<br>EVERY SEASON</h2>
+            <p class="brand-feature__desc">Discover our curated collection of premium pre-owned and brand new international footwear. Every pair is inspected, authenticated, and ready to impress.</p>
+            <a href="#" class="btn btn--outline brand-feature__cta" id="brand-feature-cta">Shop Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TOP SEARCHED PRODUCTS ========== -->
+    <section class="product-section" id="top-searched" aria-label="Top Searched Products">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Top Searched Products</h2>
+          <a href="#" class="section-link" id="link-top-searched">View All →</a>
+        </div>
+        <div class="product-grid product-grid--4">
+          <!-- Product Card 5 -->
+          <article class="product-card" id="product-5">
+            <a href="#" class="product-card__link">
+              <div class="product-card__image-wrap">
+                <img src="images/5.jpeg" alt="Dunk Low Grey Fog" class="product-card__img" loading="lazy">
+                <span class="product-card__badge product-card__badge--sale">SALE</span>
+                <button class="product-card__wishlist" aria-label="Add to wishlist">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+              </div>
+              <div class="product-card__info">
+                <span class="product-card__condition product-card__condition--very-good">Very Good</span>
+                <h3 class="product-card__title">Dunk Low Grey Fog — Men's Size 38</h3>
+                <div class="product-card__price">
+                  <span class="product-card__price--current">Rs. 7,250</span>
+                  <span class="product-card__price--original">Rs. 14,000</span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <!-- Product Card 6 -->
+          <article class="product-card" id="product-6">
+            <a href="#" class="product-card__link">
+              <div class="product-card__image-wrap">
+                <img src="images/6.jpeg" alt="SB Dunk Indigo Scales" class="product-card__img" loading="lazy">
+                <button class="product-card__wishlist" aria-label="Add to wishlist">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+              </div>
+              <div class="product-card__info">
+                <span class="product-card__condition product-card__condition--good">Good</span>
+                <h3 class="product-card__title">SB Dunk Indigo Scales — Men's Size 43</h3>
+                <div class="product-card__price">
+                  <span class="product-card__price--current">Rs. 11,500</span>
+                  <span class="product-card__price--original">Rs. 22,000</span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <!-- Product Card 7 -->
+          <article class="product-card" id="product-7">
+            <a href="#" class="product-card__link">
+              <div class="product-card__image-wrap">
+                <img src="images/7.jpeg" alt="AJ1 Low Triple White" class="product-card__img" loading="lazy">
+                <span class="product-card__badge product-card__badge--new">NEW</span>
+                <button class="product-card__wishlist" aria-label="Add to wishlist">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+              </div>
+              <div class="product-card__info">
+                <span class="product-card__condition product-card__condition--like-new">Like New</span>
+                <h3 class="product-card__title">AJ1 Low Triple White — Men's Size 42</h3>
+                <div class="product-card__price">
+                  <span class="product-card__price--current">Rs. 10,900</span>
+                  <span class="product-card__price--original">Rs. 19,500</span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <!-- Product Card 8 -->
+          <article class="product-card" id="product-8">
+            <a href="#" class="product-card__link">
+              <div class="product-card__image-wrap">
+                <img src="images/1.jpeg" alt="Gel Lyte Classic" class="product-card__img" loading="lazy">
+                <button class="product-card__wishlist" aria-label="Add to wishlist">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+              </div>
+              <div class="product-card__info">
+                <span class="product-card__condition product-card__condition--brand-new">Brand New</span>
+                <h3 class="product-card__title">Gel Lyte Classic Red — Unisex Size 40</h3>
+                <div class="product-card__price">
+                  <span class="product-card__price--current">Rs. 8,200</span>
+                </div>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SHOP BY CONDITION ========== -->
+    <section class="condition-section" id="shop-by-condition" aria-label="Shop by shoe condition">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Shop by Shoe Condition</h2>
+        </div>
+        <div class="condition-grid">
+          <a href="#" class="condition-card" id="cond-brand-new">
+            <img src="images/7.jpeg" alt="Brand New shoes" class="condition-card__img" loading="lazy">
+            <div class="condition-card__overlay">
+              <span class="condition-card__label">Brand New</span>
+              <span class="condition-card__count">245+ Pairs</span>
+            </div>
+          </a>
+          <a href="#" class="condition-card" id="cond-like-new">
+            <img src="images/4.jpeg" alt="Like New shoes" class="condition-card__img" loading="lazy">
+            <div class="condition-card__overlay">
+              <span class="condition-card__label">Like New</span>
+              <span class="condition-card__count">380+ Pairs</span>
+            </div>
+          </a>
+          <a href="#" class="condition-card" id="cond-very-good">
+            <img src="images/1.jpeg" alt="Very Good condition shoes" class="condition-card__img" loading="lazy">
+            <div class="condition-card__overlay">
+              <span class="condition-card__label">Very Good</span>
+              <span class="condition-card__count">520+ Pairs</span>
+            </div>
+          </a>
+          <a href="#" class="condition-card" id="cond-good">
+            <img src="images/6.jpeg" alt="Good condition shoes" class="condition-card__img" loading="lazy">
+            <div class="condition-card__overlay">
+              <span class="condition-card__label">Good</span>
+              <span class="condition-card__count">190+ Pairs</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SHOP BY BRANDS ========== -->
+    <section class="brands-section" id="shop-by-brands" aria-label="Shop by brands">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Shop by Brands</h2>
+        </div>
+        <div class="brands-grid">
+          <a href="#" class="brand-card" id="brand-velocity">
+            <div class="brand-card__inner">
+              <span class="brand-card__name">VELOCITY</span>
+              <span class="brand-card__tagline">Performance Runners</span>
+            </div>
+          </a>
+          <a href="#" class="brand-card" id="brand-stratos">
+            <div class="brand-card__inner">
+              <span class="brand-card__name">STRATOS</span>
+              <span class="brand-card__tagline">Trail Masters</span>
+            </div>
+          </a>
+          <a href="#" class="brand-card" id="brand-apex">
+            <div class="brand-card__inner">
+              <span class="brand-card__name">APEX</span>
+              <span class="brand-card__tagline">Street Culture</span>
+            </div>
+          </a>
+          <a href="#" class="brand-card" id="brand-summit">
+            <div class="brand-card__inner">
+              <span class="brand-card__name">SUMMIT</span>
+              <span class="brand-card__tagline">Outdoor Essentials</span>
+            </div>
+          </a>
+          <a href="#" class="brand-card" id="brand-drift">
+            <div class="brand-card__inner">
+              <span class="brand-card__name">DRIFT</span>
+              <span class="brand-card__tagline">Casual Comfort</span>
+            </div>
+          </a>
+          <a href="#" class="brand-card" id="brand-horizon">
+            <div class="brand-card__inner">
+              <span class="brand-card__name">HORIZON</span>
+              <span class="brand-card__tagline">Lifestyle Sneakers</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <!-- Newsletter / Promo Yellow Section -->
+  <section class="footer-promo" id="footer-promo" aria-label="Newsletter signup">
+    <div class="container">
+      <div class="footer-promo__inner">
+        <div class="footer-promo__text">
+          <h2 class="footer-promo__heading">JOIN THE THRIFTY SOLE FAMILY</h2>
+          <p class="footer-promo__sub">Get exclusive deals, early access to new drops, and 10% off your first order.</p>
+        </div>
+        <form class="footer-promo__form" id="newsletter-form">
+          <label for="newsletter-email" class="visually-hidden">Email address</label>
+          <input type="email" id="newsletter-email" class="footer-promo__input" placeholder="Enter your email address" required>
+          <button type="submit" class="btn btn--dark footer-promo__btn" id="newsletter-submit">SUBSCRIBE</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer" id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Column 1: About -->
+        <div class="footer-col">
+          <h3 class="footer-col__title">About Thrifty Sole</h3>
+          <p class="footer-col__text">Pakistan's most trusted marketplace for pre-loved and brand new international footwear. Every pair authenticated, every step guaranteed.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook" class="footer-social__link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram" class="footer-social__link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" aria-label="TikTok" class="footer-social__link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1 0-5.78 2.92 2.92 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 3 15.57 6.33 6.33 0 0 0 9.37 22a6.33 6.33 0 0 0 6.33-6.33V9.16a8.18 8.18 0 0 0 3.89.98V6.69z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Column 2: Customer Service -->
+        <div class="footer-col">
+          <h3 class="footer-col__title">Customer Service</h3>
+          <ul class="footer-col__list">
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Shipping Policy</a></li>
+            <li><a href="#">Returns & Exchanges</a></li>
+            <li><a href="#">Size Guide</a></li>
+            <li><a href="#">Order Tracking</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Quick Links -->
+        <div class="footer-col">
+          <h3 class="footer-col__title">Quick Links</h3>
+          <ul class="footer-col__list">
+            <li><a href="#">New Arrivals</a></li>
+            <li><a href="#">Sale Items</a></li>
+            <li><a href="#">Men's Collection</a></li>
+            <li><a href="#">Men's Collection</a></li>
+            <li><a href="#">All Brands</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Contact -->
+        <div class="footer-col">
+          <h3 class="footer-col__title">Get in Touch</h3>
+          <ul class="footer-col__list footer-col__list--contact">
+            <li>📞 0300-1234567</li>
+            <li>✉️ hello@thriftysole.pk</li>
+            <li>📍 Gulberg III, Lahore, Pakistan</li>
+            <li>🕒 Mon - Sat: 11AM - 8PM</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="footer-bottom__inner">
+          <p class="footer-bottom__copy">&copy; 2026 Thrifty Sole. All Rights Reserved.</p>
+          <div class="footer-bottom__links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Refund Policy</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================
+       PRODUCT MODAL
+       ============================================ -->
+  <div class="modal-overlay" id="product-modal">
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="Close modal">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="modal-body">
+        <div class="modal-image">
+          <img id="modal-img" src="" alt="">
+        </div>
+        <div class="modal-info">
+          <span class="product-card__condition" id="modal-condition"></span>
+          <h2 id="modal-title" class="modal-title"></h2>
+          <div class="modal-price" id="modal-price"></div>
+          <p class="modal-desc">Premium quality footwear, authenticated and inspected for your peace of mind. Experience comfort and style like never before.</p>
+          <div class="modal-actions">
+            <button class="btn btn--primary btn--full" id="modal-add-cart">ADD TO CART</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================
+       FLOATING WHATSAPP BUTTON
+       ============================================ -->
+  <a href="https://wa.me/923001234567" class="whatsapp-float" id="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
